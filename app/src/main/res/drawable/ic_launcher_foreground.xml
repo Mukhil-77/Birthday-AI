@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.65"
+        android:scaleY="0.65"
+        android:translateX="18.9"
+        android:translateY="18.9">
+        <!-- AI Sparkle Top Left -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M32,24 L34,18 L36,24 L42,26 L36,28 L34,34 L32,28 L26,26 Z" />
+
+        <!-- AI Sparkle Top Right -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M76,20 L77.5,15 L79,20 L84,21.5 L79,23 L77.5,28 L76,23 L71,21.5 Z" />
+
+        <!-- Candle Flame -->
+        <path
+            android:fillColor="#FFB300"
+            android:pathData="M54,22 C52,26 51,29 54,34 C57,29 56,26 54,22 Z" />
+
+        <!-- Candle Stick -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M52,34 h4 v14 h-4 z" />
+
+        <!-- Cake Top Tier -->
+        <path
+            android:fillColor="#E0E7FF"
+            android:pathData="M36,48 h36 c2.2,0 4,1.8 4,4 v14 c0,2.2 -1.8,4 -4,4 h-36 c-2.2,0 -4,-1.8 -4,-4 v-14 c0,-2.2 1.8,-4 4,-4 z" />
+
+        <!-- Frosting Wave Top -->
+        <path
+            android:fillColor="#818CF8"
+            android:pathData="M32,54 q5,4 10,0 q5,4 10,0 q5,4 10,0 q5,4 10,0 v-2 c0,-2.2 -1.8,-4 -4,-4 h-36 c-2.2,0 -4,1.8 -4,4 v2 z" />
+
+        <!-- Cake Bottom Tier -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M24,70 h60 c2.2,0 4,1.8 4,4 v18 c0,2.2 -1.8,4 -4,4 h-60 c-2.2,0 -4,-1.8 -4,-4 v-18 c0,-2.2 1.8,-4 4,-4 z" />
+
+        <!-- Frosting Wave Bottom -->
+        <path
+            android:fillColor="#6366F1"
+            android:pathData="M20,77 q7,5 14,0 q7,5 14,0 q7,5 14,0 q7,5 14,0 q7,5 14,0 v-3 c0,-2.2 -1.8,-4 -4,-4 h-60 c-2.2,0 -4,1.8 -4,4 v3 z" />
+
+        <!-- Base Plate -->
+        <path
+            android:fillColor="#C7D2FE"
+            android:pathData="M16,96 h76 c2.2,0 4,1.8 4,3 c0,1.2 -1.8,3 -4,3 h-76 c-2.2,0 -4,-1.8 -4,-3 c0,-1.2 1.8,-3 4,-3 z" />
+    </group>
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Birthday AI",
+  "description": "Smart AI-powered birthday reminder, calendar, natural language processor, and birthday intelligence tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
